@@ -28,15 +28,6 @@ The `Demo.vue` should look like this:
 
 -- 
 
-**- I'm going to look at implementing datatable**
-
-Data Table & Index Table are only 2 remaining components that we're working on. They are the most complicated components. 
-And we're trying to finish (soon) those 2 components, after that we can happily to release *v1.0.0* of the lib. 
-
-I think we can complete on mid of Jul. 
-
--- 
-
 **How close to the Polaris spec do you want to keep it? Like is having both <template #label> and :label OK with you?**
 
 We're trying to build the lib as much close as Polaris React version, but it should more easy to use and familiar with Vue developers. 
